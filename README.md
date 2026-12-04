@@ -1,6 +1,6 @@
 # Analytics & Business Insights Portfolio
 
-**Business Intelligence & Commercial Analytics | Marketing & Customer Insights | Decision Support**
+**Business Intelligence & Commercial Analytics · Marketing & Customer Insights · Decision Support**
 
 My analytical focus is translating business performance data into actionable insights through SQL-based analysis, business intelligence, performance diagnosis and reliable reporting. My background spans marketplace analytics, digital marketing and operational analytics, supported by a Master's in Data Science.
 
@@ -25,7 +25,7 @@ My analytical focus is translating business performance data into actionable ins
 ### SearchGuru by NP Digital
 **Senior SEO Specialist** (Jun 2023 – Dec 2025) · **SEO Specialist** (Feb 2021 – May 2023)
 
-- Designed and maintained integrated client reporting workflows across analytics platforms, reducing reporting and data preparation time by approximately 70% (from around four hours to one hour, as reported in the résumé).
+- Designed and maintained integrated client reporting workflows across analytics platforms, reducing reporting and data preparation time by approximately 70%.
 - Built and maintained regional BI and digital performance reporting workflows using SQL, BigQuery, GA4, Google Search Console, Tableau and Looker Studio.
 - Analysed SEO/ASO performance, digital acquisition, keyword visibility, landing pages and conversion funnels across APAC markets.
 - Used KPI monitoring, segmentation and root-cause analysis to identify optimisation opportunities and translate findings into stakeholder-ready recommendations.
@@ -43,7 +43,7 @@ My analytical focus is translating business performance data into actionable ins
 
 ### Upcoming analytics portfolio
 
-These independent projects are planned workspaces, not completed case studies. They focus on reproducible analysis, business decisions and measurable outcomes.
+These independent projects are planned workspaces, not completed case studies. They focus on reproducible analysis, business decisions and measurable outcomes. Each project README sets out its intended scope, deliverables and data requirements. The customer growth project also includes a potential SQL-based KPI mart and executive dashboard.
 
 | Project | Focus | Status |
 | --- | --- | --- |
@@ -57,9 +57,6 @@ These independent projects are planned workspaces, not completed case studies. T
 
 [Portfolio website](https://kin-hong-tan.github.io/)
 
-### Additional design concept
-
-**BI KPI Mart / Executive Dashboard** — a SQL-based KPI mart and dashboard design concept for reporting across markets, channels and funnel stages. The planned metric layer covers revenue, conversion, retention and data quality checks. Implementation and validated results are not yet published.
 
 ## Technical & analytical capabilities
 
