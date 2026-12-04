@@ -2,42 +2,41 @@
 
 **Business Intelligence & Commercial Analytics | Marketing & Customer Insights | Decision Support**
 
-Analytics and business insights professional with experience across marketplace, digital marketing and operational analytics, supported by a Master's in Data Science. My focus is connecting SQL-based analysis, performance diagnosis and reliable reporting to business decisions, with a foundation in digital acquisition, conversion analysis and stakeholder-facing delivery.
+My analytical focus is translating business performance data into actionable insights through SQL-based analysis, business intelligence, performance diagnosis and reliable reporting. My background spans marketplace analytics, digital marketing and operational analytics, supported by a Master's in Data Science.
 
-## Core competencies
+## Areas of focus
 
-| Area | Capabilities and tools |
+| Commercial & business analytics | Marketing & customer analytics |
 | --- | --- |
-| Business & commercial analytics | Marketplace performance, seller adoption, advertising monetisation, performance segmentation, variance analysis, KPI monitoring and root-cause diagnosis |
-| Marketing & customer analytics | Digital measurement, SEO/ASO analytics, acquisition and conversion funnels, attribution analysis, customer segmentation and campaign performance |
-| Data & business intelligence | SQL, BigQuery, Tableau, Looker Studio, Excel, Google Sheets, dashboard development and reporting automation |
-| Digital measurement | Google Analytics 4 (GA4), Google Search Console (GSC), Google Tag Manager (GTM) |
-| Business execution | Problem scoping, requirements gathering, initiative prioritisation, project management, stakeholder communication, executive reporting and cross-functional collaboration |
-| Additional technical skills | AI-assisted Python and Google Apps Script; Power BI (working knowledge) |
+| Marketplace performance and seller adoption | Digital acquisition and conversion funnels |
+| Advertising spend and monetisation | SEO and ASO performance analysis |
+| KPI monitoring, segmentation and variance analysis | Digital measurement and attribution analysis |
+| Commercial performance diagnosis and decision support | Customer segmentation and campaign performance |
 
 ## Professional experience
 
 ### Shopee — Senior Business Intelligence Analyst
 *Aug 2026 – Nov 2026*
 
-- Analysed Paid Ads business performance across seller adoption, advertising spend, monetisation, traffic and conversion to support commercial growth decisions.
+- Analysed Paid Ads performance across seller adoption, advertising spend, monetisation, traffic and conversion to support commercial decisions.
 - Investigated Cross Border marketplace performance across seller segments, product assortment, category growth and marketplace supply.
-- Conducted KPI monitoring and analytical deep dives to identify performance gaps and growth opportunities, delivering insights to commercial and cross-functional stakeholders.
+- Conducted KPI monitoring and analytical deep dives to identify performance gaps and growth opportunities, communicating findings to commercial and cross-functional stakeholders.
 
 ### SearchGuru by NP Digital
 **Senior SEO Specialist** (Jun 2023 – Dec 2025) · **SEO Specialist** (Feb 2021 – May 2023)
 
-- Designed and maintained integrated client reporting automation, reducing recurring reporting and data preparation time by approximately 70%.
-- Built regional BI and digital performance reporting workflows using SQL, BigQuery, GA4, Google Search Console, Tableau and Looker Studio.
-- Analysed SEO/ASO performance, acquisition, keyword visibility, landing pages and conversion funnels across APAC markets; used KPI monitoring, segmentation and root-cause investigations to identify optimisation opportunities.
-- Gathered reporting requirements, managed analytical project delivery and translated findings into stakeholder-ready recommendations.
+- Designed and maintained integrated client reporting workflows across analytics platforms, reducing reporting and data preparation time by approximately 70% (from around four hours to one hour, as reported in the résumé).
+- Built and maintained regional BI and digital performance reporting workflows using SQL, BigQuery, GA4, Google Search Console, Tableau and Looker Studio.
+- Analysed SEO/ASO performance, digital acquisition, keyword visibility, landing pages and conversion funnels across APAC markets.
+- Used KPI monitoring, segmentation and root-cause analysis to identify optimisation opportunities and translate findings into stakeholder-ready recommendations.
+- Managed reporting requirements, analytical project delivery and stakeholder communication.
 - Applied structured LLM prompts and AI-assisted code generation to streamline research, reporting and preliminary insight generation.
 
 ### Intel Technology Sdn. Bhd. — Process & Equipment Engineer
 *Jan 2018 – Feb 2021*
 
 - Applied statistical process control, KPI monitoring and root-cause analysis to investigate manufacturing yield, process and equipment deviations.
-- Used data monitoring and reporting workflows to support anomaly detection, process investigation and operational decision-making.
+- Used data monitoring and reporting workflows to support anomaly detection, process investigations and operational decisions.
 - Delivered operational KPI reports and collaborated with engineering teams on process improvement initiatives.
 
 ## Projects
@@ -62,15 +61,25 @@ These independent projects are planned workspaces, not completed case studies. T
 
 **BI KPI Mart / Executive Dashboard** — a SQL-based KPI mart and dashboard design concept for reporting across markets, channels and funnel stages. The planned metric layer covers revenue, conversion, retention and data quality checks. Implementation and validated results are not yet published.
 
+## Technical & analytical capabilities
+
+| Area | Skills and tools |
+| --- | --- |
+| Data analysis & BI | SQL, BigQuery, Tableau, Looker Studio, Excel, Google Sheets, dashboard development and reporting automation |
+| Digital measurement | Google Analytics 4 (GA4), Google Search Console (GSC), Google Tag Manager (GTM), SEO/ASO analytics |
+| Commercial analysis | Marketplace analytics, seller adoption, monetisation analysis, performance segmentation, KPI monitoring, variance analysis and root-cause diagnosis |
+| Business execution | Problem scoping, requirements gathering, initiative prioritisation, project management, stakeholder management, executive reporting and data storytelling |
+| Additional technical skills | Python and Google Apps Script (AI-assisted automation); Power BI (working knowledge) |
+
 ## Education
 
-- Master in Data Science — Universiti Malaya (Mar 2024 – Mar 2025)
-- Bachelor of Mechanical Engineering — Monash University Malaysia (Jan 2013 – Dec 2016)
+- **Master in Data Science** — Universiti Malaya (Mar 2024 – Mar 2025) · CGPA: 3.65/4.00
+- **Bachelor of Mechanical Engineering** — Monash University Malaysia (Jan 2013 – Dec 2016)
 
 ## Selected academic research
 
 **Exploring the Potential of Large Language Models (LLMs) in Aspect-Based Sentiment Analysis**
 
-Compared sentiment analysis models across benchmark datasets to examine cross-domain performance, model selection and practical applications for scalable customer feedback analysis.
+Comparative evaluation of NLP and large language models across benchmark datasets, examining aspect-level sentiment classification, cross-domain performance and practical applications for scalable customer feedback analysis.
 
 [Research repository](https://github.com/Kin-Hong-Tan/Masters-of-Data-Science-Research-Project)
