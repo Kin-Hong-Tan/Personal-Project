@@ -1,4 +1,6 @@
-# Master of Data Science Student
+# Analytics & Business Insights Portfolio
+
+A portfolio of business analytics, commercial strategy and applied data science projects, building on digital marketing and engineering foundations.
 
 ## Education							       		
 - M.S., Data Science | University Malaya (_Feb 2025_)	 			        		
@@ -18,20 +20,21 @@
 
 ## Projects
 
-### Masters of Data Science Research Project
-[Link](https://github.com/Kin-Hong-Tan/Masters-of-Data-Science-Research-Project)
+### Upcoming analytics portfolio
 
-This repository contains the official code and documentation for the research project titled "Comparative Analysis of Large Language Models (LLMs) and Traditional Models for Aspect-Based Sentiment Analysis (ABSA)." The study evaluates and contrasts the performance of LLMs like GPT-4o-mini, Gemini 1.5 Flash 8B and Gemini 1.0 Pro with traditional models like LSTM and DeBERTa in the context of ABSA.
+These independent projects are planned workspaces, not completed case studies. They focus on reproducible analysis, business decisions and measurable outcomes.
 
-### Masters of Data Science Coursework
-[Link](https://github.com/Kin-Hong-Tan/Master-of-Data-Science-Coursework)
+| Project | Focus | Status |
+| --- | --- | --- |
+| [01 — Marketplace Growth & Monetisation Intelligence](projects/01-marketplace-growth-monetisation/) | Commercial analytics, marketplace unit economics, pricing, revenue forecasting and experimentation | Planned |
+| [02 — Customer Growth & Predictive Intelligence](projects/02-customer-growth-predictive-intelligence/) | Customer lifecycle, cohort analysis, SQL, BI and predictive modelling | Planned |
 
-This repository contains the official code and documentation for my coursework of Masters of Data Science @ University of Malaya
+### Academic projects
 
-### Personal Project
-[Link](https://github.com/Kin-Hong-Tan/Personal-Project/tree/main/recommender-project)
+- [Master of Data Science Research Project](https://github.com/Kin-Hong-Tan/Masters-of-Data-Science-Research-Project) — Comparative analysis of large language models and traditional models for aspect-based sentiment analysis.
+- [Master of Data Science Coursework](https://github.com/Kin-Hong-Tan/Master-of-Data-Science-Coursework) — Academic coursework and applied data science exercises.
 
-This repository contains the official code and documentation for my personal discovery in Data Science Applications (Current Focus: Recommendation Engines).
+[Portfolio website](https://kin-hong-tan.github.io/)
 
 ## Certifications
 1. [Develop Your Skills with Large Language Models](https://www.linkedin.com/in/kin-hong-tan/details/certifications/1727580488311/single-media-viewer/?profileId=ACoAAB06pRMBd_ZZ1T7ezkloRoDjI-KDsFS7LEc)
