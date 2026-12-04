@@ -1,22 +1,42 @@
 # Analytics & Business Insights Portfolio
 
-A portfolio of business analytics, commercial strategy and applied data science projects, building on digital marketing and engineering foundations.
+Business intelligence, commercial analytics, customer growth and applied data science.
 
-## Education							       		
-- M.S., Data Science | University Malaya (_Feb 2025_)	 			        		
-- B.S., Mech. Eng. | Monash University Malaysia (_Dec 2017_)
+My background spans marketplace, digital and operational analytics, supported by a master's degree in data science. I focus on connecting reliable data, clear KPI definitions and business requirements to actionable insights.
 
-## Work Experience
-**Assistant SEO Manager @ SearchGuru by NP Digital (_Feb 2021 - Mar 2025_)**
-- Led SEO and App Store Optimization (ASO) strategies for multiple high-value accounts across APAC (e.g., Great Eastern, Boost, InstaCash), driving significant improvements in visibility and conversion.
-- Designed and maintained custom reporting dashboards using Google Data Studio, integrating data pipelines to optimize SEO campaigns—complementary to platforms like Tableau and Power BI.
-- Collaborated closely with internal teams and clients to align reporting insights with strategic business objectives.
-- Delivered multi-market competitive analysis and keyword intelligence to support strategic pitching for clients including Cartier and CIMB.
-- Pioneered automation workflows by integrating ChatGPT, streamlining reporting and content generation; conducted team-wide enablement sessions to enhance data literacy and promote AI adoption.
+## Professional experience
 
-**Process & Equipment Engineer @ Intel Corporation (_Jan 2018 - Feb 2021_)**
-- Applied statistical process control (SPC) methods to improve operational efficiency and reliability in highvolume semiconductor manufacturing.
-- Built automated analytics solutions using Python, SQL, and JMP for data pipeline development, root cause analysis, and production monitoring.
+### Shopee — Senior Business Intelligence Analyst
+*Aug 2026 – Nov 2026*
+
+- Conducted Paid Ads and Cross Border analytics covering seller adoption, advertising spend, monetisation, assortment and marketplace supply to support commercial decisions.
+- Delivered KPI monitoring, performance segmentation and analytical investigations for commercial and cross-functional stakeholders.
+
+### SearchGuru by NP Digital
+*Feb 2021 – Dec 2025*
+
+**Senior SEO Specialist** (Jun 2023 – Dec 2025) · **SEO Specialist** (Feb 2021 – May 2023)
+
+- Designed and maintained multi-source reporting workflows using SQL, BigQuery, GA4 and API integrations, reducing recurring reporting and data preparation time by an estimated 70%.
+- Defined KPIs, reporting guardrails and data quality checks; investigated anomalies and performance deviations.
+- Developed regional BI reporting and stakeholder-facing dashboards using Tableau and Looker Studio.
+- Translated business requirements into analytical workflows, coordinated project delivery and used AI-assisted Python and Google Apps Script to streamline recurring tasks.
+
+### Intel Technology — Process & Equipment Engineer
+*Jan 2018 – Feb 2021*
+
+- Used SQL, Python and JMP workflows for operational data collection, anomaly detection and process monitoring.
+- Applied statistical process control and root-cause analysis to investigate process deviations and communicate findings.
+
+## Technical & business competencies
+
+| Area | Competencies |
+| --- | --- |
+| Commercial analytics | Seller adoption, advertising and monetisation metrics, performance segmentation, marketplace supply |
+| Data platforms & integration | SQL, BigQuery, APIs, automated data consolidation and reporting |
+| BI & data quality | KPI definition, data validation, anomaly monitoring, Tableau, Looker Studio, Excel; Power BI (working knowledge) |
+| Development & delivery | AI-assisted Python and Google Apps Script, requirements gathering, stakeholder communication, cross-functional delivery |
+| Analytical foundations | Statistical process control, root-cause analysis, digital marketing and data science |
 
 ## Projects
 
@@ -36,28 +56,12 @@ These independent projects are planned workspaces, not completed case studies. T
 
 [Portfolio website](https://kin-hong-tan.github.io/)
 
-## Certifications
-1. [Develop Your Skills with Large Language Models](https://www.linkedin.com/in/kin-hong-tan/details/certifications/1727580488311/single-media-viewer/?profileId=ACoAAB06pRMBd_ZZ1T7ezkloRoDjI-KDsFS7LEc)
-2. AWS Cloud Foundations
-   
-## Skills
+### Additional design concept
 
-**Data Science**
-- Python / R / SQL 
-- Statistics / Machine Learning / MLOps(TensorFlow/PyTorch)
-- BigQuery / Data Pipeline
-- AWS / GCP / Azure 
-- Data Visualization / Dashboard Development
-- Market Research / Competitive Intelligence
+**BI KPI Mart / Executive Dashboard** — a SQL-based KPI mart and dashboard design concept for reporting across markets, channels and funnel stages. The planned metric layer covers revenue, conversion, retention and data quality checks. Implementation and validated results are not yet published.
 
-**Marketing Analytics**
-- Search Engine Optimisation (SEO) / App Store Optimisation (ASO)
-- Google Analytics / Google Search Console
-- Ahrefs / SEMrush / Screaming Frog
-- Tableau / Power BI / Data Studio
-- HTML / CSS / JavaScript
+## Education
 
-**Soft Skills**
-- Project Management
-- Stakeholder Engagement
-- Client Presentation
+- Master in Data Science — Universiti Malaya (Mar 2024 – Mar 2025)
+- Bachelor of Mechanical Engineering — Monash University Malaysia
+
