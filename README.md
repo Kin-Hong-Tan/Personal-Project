@@ -1,42 +1,44 @@
 # Analytics & Business Insights Portfolio
 
-Business intelligence, commercial analytics, customer growth and applied data science.
+**Business Intelligence & Commercial Analytics | Marketing & Customer Insights | Decision Support**
 
-My background spans marketplace, digital and operational analytics, supported by a master's degree in data science. I focus on connecting reliable data, clear KPI definitions and business requirements to actionable insights.
+Analytics and business insights professional with experience across marketplace, digital marketing and operational analytics, supported by a Master's in Data Science. My focus is connecting SQL-based analysis, performance diagnosis and reliable reporting to business decisions, with a foundation in digital acquisition, conversion analysis and stakeholder-facing delivery.
+
+## Core competencies
+
+| Area | Capabilities and tools |
+| --- | --- |
+| Business & commercial analytics | Marketplace performance, seller adoption, advertising monetisation, performance segmentation, variance analysis, KPI monitoring and root-cause diagnosis |
+| Marketing & customer analytics | Digital measurement, SEO/ASO analytics, acquisition and conversion funnels, attribution analysis, customer segmentation and campaign performance |
+| Data & business intelligence | SQL, BigQuery, Tableau, Looker Studio, Excel, Google Sheets, dashboard development and reporting automation |
+| Digital measurement | Google Analytics 4 (GA4), Google Search Console (GSC), Google Tag Manager (GTM) |
+| Business execution | Problem scoping, requirements gathering, initiative prioritisation, project management, stakeholder communication, executive reporting and cross-functional collaboration |
+| Additional technical skills | AI-assisted Python and Google Apps Script; Power BI (working knowledge) |
 
 ## Professional experience
 
 ### Shopee — Senior Business Intelligence Analyst
 *Aug 2026 – Nov 2026*
 
-- Conducted Paid Ads and Cross Border analytics covering seller adoption, advertising spend, monetisation, assortment and marketplace supply to support commercial decisions.
-- Delivered KPI monitoring, performance segmentation and analytical investigations for commercial and cross-functional stakeholders.
+- Analysed Paid Ads business performance across seller adoption, advertising spend, monetisation, traffic and conversion to support commercial growth decisions.
+- Investigated Cross Border marketplace performance across seller segments, product assortment, category growth and marketplace supply.
+- Conducted KPI monitoring and analytical deep dives to identify performance gaps and growth opportunities, delivering insights to commercial and cross-functional stakeholders.
 
 ### SearchGuru by NP Digital
-*Feb 2021 – Dec 2025*
-
 **Senior SEO Specialist** (Jun 2023 – Dec 2025) · **SEO Specialist** (Feb 2021 – May 2023)
 
-- Designed and maintained multi-source reporting workflows using SQL, BigQuery, GA4 and API integrations, reducing recurring reporting and data preparation time by an estimated 70%.
-- Defined KPIs, reporting guardrails and data quality checks; investigated anomalies and performance deviations.
-- Developed regional BI reporting and stakeholder-facing dashboards using Tableau and Looker Studio.
-- Translated business requirements into analytical workflows, coordinated project delivery and used AI-assisted Python and Google Apps Script to streamline recurring tasks.
+- Designed and maintained integrated client reporting automation, reducing recurring reporting and data preparation time by approximately 70%.
+- Built regional BI and digital performance reporting workflows using SQL, BigQuery, GA4, Google Search Console, Tableau and Looker Studio.
+- Analysed SEO/ASO performance, acquisition, keyword visibility, landing pages and conversion funnels across APAC markets; used KPI monitoring, segmentation and root-cause investigations to identify optimisation opportunities.
+- Gathered reporting requirements, managed analytical project delivery and translated findings into stakeholder-ready recommendations.
+- Applied structured LLM prompts and AI-assisted code generation to streamline research, reporting and preliminary insight generation.
 
-### Intel Technology — Process & Equipment Engineer
+### Intel Technology Sdn. Bhd. — Process & Equipment Engineer
 *Jan 2018 – Feb 2021*
 
-- Used SQL, Python and JMP workflows for operational data collection, anomaly detection and process monitoring.
-- Applied statistical process control and root-cause analysis to investigate process deviations and communicate findings.
-
-## Technical & business competencies
-
-| Area | Competencies |
-| --- | --- |
-| Commercial analytics | Seller adoption, advertising and monetisation metrics, performance segmentation, marketplace supply |
-| Data platforms & integration | SQL, BigQuery, APIs, automated data consolidation and reporting |
-| BI & data quality | KPI definition, data validation, anomaly monitoring, Tableau, Looker Studio, Excel; Power BI (working knowledge) |
-| Development & delivery | AI-assisted Python and Google Apps Script, requirements gathering, stakeholder communication, cross-functional delivery |
-| Analytical foundations | Statistical process control, root-cause analysis, digital marketing and data science |
+- Applied statistical process control, KPI monitoring and root-cause analysis to investigate manufacturing yield, process and equipment deviations.
+- Used data monitoring and reporting workflows to support anomaly detection, process investigation and operational decision-making.
+- Delivered operational KPI reports and collaborated with engineering teams on process improvement initiatives.
 
 ## Projects
 
@@ -63,5 +65,12 @@ These independent projects are planned workspaces, not completed case studies. T
 ## Education
 
 - Master in Data Science — Universiti Malaya (Mar 2024 – Mar 2025)
-- Bachelor of Mechanical Engineering — Monash University Malaysia
+- Bachelor of Mechanical Engineering — Monash University Malaysia (Jan 2013 – Dec 2016)
 
+## Selected academic research
+
+**Exploring the Potential of Large Language Models (LLMs) in Aspect-Based Sentiment Analysis**
+
+Compared sentiment analysis models across benchmark datasets to examine cross-domain performance, model selection and practical applications for scalable customer feedback analysis.
+
+[Research repository](https://github.com/Kin-Hong-Tan/Masters-of-Data-Science-Research-Project)
